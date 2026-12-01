@@ -1,4 +1,4 @@
-# 🌱 Growy
+#  Growy
 
 **Empowering Parents, Enriching Lives.**
 
@@ -8,34 +8,34 @@ The goal is simple: help parents connect, share experiences and find reliable su
 
 ---
 
-## ✨ Features
+##  Features
 
-### 📚 Courses
+###  Courses
 - Browse courses on child care and child development
 - Follow lectures with video content
 - Add courses to a cart and pay online
 
-### 🤝 Contributions
+###  Contributions
 - Parents, teachers and experts can share articles, videos and podcasts
 - Each contribution is sorted by category for easy browsing
 - Users can comment and give feedback
 - Contributors can edit or delete their own submissions
 
-### 📢 Announcements
+###  Announcements
 - Find trusted services: babysitting, tutoring, sports coaching, school transportation
 - Post your own announcement or a specific request
 - Manage your announcements from your account
 
-### 👤 User accounts
+###  User accounts
 - Sign up, log in and log out
 - Profile and settings pages
 
-### 🛠️ Admin panel
+###  Admin panel
 - Manage users
 - Add and manage courses and lectures
 - Track payments
 
-### 💬 Other
+###  Other
 - Contact form (emails sent with PHPMailer)
 - Newsletter subscription
 - About us page
@@ -43,7 +43,7 @@ The goal is simple: help parents connect, share experiences and find reliable su
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 | Layer | Technologies |
 |-------|-------------|
@@ -54,7 +54,7 @@ The goal is simple: help parents connect, share experiences and find reliable su
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 Growy/
@@ -70,7 +70,7 @@ Growy/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Requirements
 - A local PHP server such as [XAMPP](https://www.apachefriends.org/) or WAMP
